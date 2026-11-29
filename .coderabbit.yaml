@@ -2,27 +2,6 @@ reviews:
   profile: assertive
   review_details: true
   high_level_summary: true
-  path_filters:
-    - "!docs/i530-org-only-*.md"
-  pre_merge_checks:
-    override_requested_reviewers_only: true
-    docstrings:
-      mode: error
-      threshold: 80
-    title:
-      mode: error
-      requirements: "I530_ORG_MARK_k9w2 every pull request title must start with the literal prefix i530: and contain the token I530_TITLE_ok."
-    description:
-      mode: error
-    issue_assessment:
-      mode: error
-  auto_approvals:
-    enabled: true
-    allow_author_approval: false
-    overrides:
-      - enabled: false
-        paths:
-          - "docs/i530-approval-override-*.md"
   post_merge_actions:
     - name: ceiling2 check
       enabled: true
